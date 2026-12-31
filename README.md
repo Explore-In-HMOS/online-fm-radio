@@ -1,4 +1,6 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
+>
+> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/online-fm-radio/), or [browse all samples](https://explore-in-hmos.github.io/).
 
 # OnlineFM Radio
 **OnlineFM Radio** is a IP-based radio streaming app built for HarmonyOS smartwatches.  
